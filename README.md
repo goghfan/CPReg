@@ -4,6 +4,8 @@ Official PyTorch implementation for **Conditional Pose Proposal Coverage for Rob
 
 > **Authors:** Fan Gao, Yuanbo He, Jiahao Cui, Yuting Guo, Qing Xia, Shuai Li, Aimin Hao
 
+- **Supplementary Material:** [Supplementary_Material.pdf](Supplementary_Material.pdf)
+
 ## Overview
 
 CPReg addresses projection-induced ambiguity and wrong-basin convergence in single-view 2D–3D medical image registration. Instead of initializing local similarity optimization from a single deterministic pose regression, CPReg predicts an image-conditioned Gaussian mixture proposal on $\mathfrak{se}(3)$ and performs:
