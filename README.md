@@ -19,8 +19,8 @@ CPReg addresses projection-induced ambiguity and wrong-basin convergence in sing
 A Linux + CUDA environment with Python 3.10+ is recommended.
 
 ```bash
-git clone https://github.com/goghfan/CPReg-AAAI2027.git
-cd CPReg-AAAI2027
+git clone https://github.com/goghfan/CPReg.git
+cd CPReg
 pip install -r requirements.txt
 ```
 
@@ -85,7 +85,7 @@ python scripts/eval_ljubljana.py \
 ## Repository Structure
 
 ```text
-CPReg-AAAI2027/
+CPReg/
 ├── cpreg/
 │   ├── calibration.py       # RigidTransform, SE(3)/SO(3) conversions, perspective projection
 │   ├── deepfluoro.py        # DeepFluoro HDF5 loader, DRR setup, and landmark TRE evaluator
